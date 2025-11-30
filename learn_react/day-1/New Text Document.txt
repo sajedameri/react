@@ -1,0 +1,24 @@
+import React from 'react';
+
+const peopleList = ()=>{
+  const people =[
+    { id: 1, name: "Yousuf", age:20},
+     { id: 2, name: "Abdullah", age:3
+      },
+     { id: 3, name: "Raihan", age:10},
+  ];
+  return (
+    <div>
+    <h2>list</h2>
+    <ul>
+      {people.map((person)=>(
+<li key={person.id}> 
+fullName: {person.name}, Age: {person.age}, Id: {person.id}
+</li>
+  ))}
+    </ul>
+    </div>
+  )
+}
+
+export default peopleList
